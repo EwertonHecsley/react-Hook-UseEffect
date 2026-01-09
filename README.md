@@ -9,14 +9,14 @@ Este projeto tem como objetivo praticar:
 - Uso do hook `useEffect` para fazer requisições HTTP na montagem do componente.
 - Controle de estado com `useState` para dados, loading e erro.
 - Paginação baseada nas informações de navegação (`next` e `prev`) retornadas pela API.
-- Ajustes simples de layout responsivo utilizando estilos inline e detecção manual da largura da janela.[web:38][web:133]
+- Ajustes simples de layout responsivo utilizando estilos inline e detecção manual da largura da janela.
 
 ## 🧠 Conceitos praticados
 
 - Disparo de efeitos apenas uma vez, usando `useEffect` com array de dependências vazio.
 - Encapsulamento da lógica de busca em uma função reutilizável (`fetchPage`).
 - Tratamento de erros de rede e de resposta HTTP (`response.ok`) com feedback visual para o usuário.
-- Renderização condicional para estados de carregamento, erro e dados disponíveis.[web:38][web:131]
+- Renderização condicional para estados de carregamento, erro e dados disponíveis.
 
 ## ⚙️ Tecnologias utilizadas
 
