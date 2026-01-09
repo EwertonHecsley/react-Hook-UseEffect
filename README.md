@@ -1,16 +1,31 @@
-# React + Vite
+# Estudo de useEffect com consumo de API pública
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação em React criada com foco no estudo do hook **useEffect**, utilizando uma API pública para listar personagens com paginação, estados de carregamento e tratamento de erros.
 
-Currently, two official plugins are available:
+## 🎯 Objetivo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Este projeto tem como objetivo praticar:
 
-## React Compiler
+- Uso do hook `useEffect` para fazer requisições HTTP na montagem do componente.
+- Controle de estado com `useState` para dados, loading e erro.
+- Paginação baseada nas informações de navegação (`next` e `prev`) retornadas pela API.
+- Ajustes simples de layout responsivo utilizando estilos inline e detecção manual da largura da janela.[web:38][web:133]
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🧠 Conceitos praticados
 
-## Expanding the ESLint configuration
+- Disparo de efeitos apenas uma vez, usando `useEffect` com array de dependências vazio.
+- Encapsulamento da lógica de busca em uma função reutilizável (`fetchPage`).
+- Tratamento de erros de rede e de resposta HTTP (`response.ok`) com feedback visual para o usuário.
+- Renderização condicional para estados de carregamento, erro e dados disponíveis.[web:38][web:131]
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ⚙️ Tecnologias utilizadas
+
+- React
+- Hooks: `useEffect` e `useState`
+- Fetch nativo do navegador para consumo de API pública
+- Estilos inline para layout em grid e ajustes básicos de responsividade
+
+## Imagem
+
+<img width="1895" height="906" alt="image" src="https://github.com/user-attachments/assets/43f6a490-43e4-4c3c-850f-9dff5fb31eca" />
+
